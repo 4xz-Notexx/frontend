@@ -1,7 +1,7 @@
 import axios from "axios";
 
 const API = axios.create({
-    baseURL: "http://3.85.143.12:8000/"
+    baseURL: "http://3.85.143.12:8000"
 });
 
 export const askAI = ({ user_id, question, difficulty }) =>
